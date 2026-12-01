@@ -1,82 +1,126 @@
-<h1 align="center">Hi there, I'm Ramsaheb Prasad 👋</h1>
+# Hi there, I'm Ramsaheb Prasad 👋
 
-<h3 align="center">AI/ML Engineer | Generative AI | LLMs | Computer Vision</h3>
+### AI Engineer | ML Engineer | Generative AI | LLM Engineering
 
 <p align="center">
-  <a href="https://linkedin.com/in/ramsaheb-prasad-0ba0202b1"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ramsahebprasad1234@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/ramsaheb-prasad-0ba0202b1">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ramsaheb.r.prasad@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Ramsaheb">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am an AI/ML Engineer who recently completed my B.Tech in Computer Science and Engineering (currently awaiting final results) from St. John College of Engineering and Management. I specialize in building scalable, real-world AI solutions, from fine-tuning Large Language Models to deploying robust Computer Vision systems. 
+I'm a Computer Engineering graduate focused on AI/ML engineering, with hands-on experience in deep learning, Generative AI, and building LLM-powered applications.
 
-*   🔭 **Currently exploring:** Agentic AI, Voice-Controlled Local Agents, and efficient LLM inference under limited compute.
-*   💻 **Main focus:** Retrieval-Augmented Generation (RAG), QLoRA fine-tuning, and end-to-end MLOps pipelines.
+My interests include fine-tuning open-source LLMs, developing RAG systems, building multimodal AI applications, and engineering scalable AI backends.
 
----
-
-## 💼 Experience
-
-*   **AI Developer Intern @ Arkham Archives** *(Jun 2025 – Sep 2025)*
-    *   Built a scalable LLM-powered backend (FastAPI, Supabase) for adaptive question generation and automated evaluation.
-    *   Developed technical interview and personalized learning AI modules, reducing manual effort by ~60%.
-    *   Integrated Generative AI APIs (text-to-image, text-to-music) and deployed a RAG-based chatbot.
-*   **Student Campus Ambassador @ Google** *(Aug 2025 – Dec 2025)*
-    *   Led technical workshops focusing on Generative AI, cloud deployment, and modern ML tools for 50+ students.
+- 🔭 **Currently exploring:** Agentic AI, LLM inference optimization, and scalable AI systems.
+- 🧠 **Core interests:** Generative AI, QLoRA/PEFT, RAG, NLP, and Computer Vision.
+- 💻 **Primary stack:** Python, PyTorch, Hugging Face, FastAPI, and Docker.
 
 ---
 
-## 🚀 Top Projects
+## 💼 Professional Experience
 
-### 🎙️ [Voice-Controlled Local AI Agent](https://github.com/Ramsaheb/mem0-voice-agent)
-**Tech Stack:** `Ollama`, `Groq Whisper`, `LLaMA 3.2`, `Streamlit`, `Python`
-*   Built a voice AI agent pipeline utilizing Whisper for STT and LLaMA 3.2 for intent classification.
-*   Implemented sandboxed tool execution with session memory and human-in-the-loop confirmation for tasks like code generation and file creation.
+### Associate Data Scientist | Blackcoffer Consulting
+*Jul 2026 – Nov 2026 | Remote*
 
-### 👁️ [AI-Powered Classroom Attendance & Engagement System](https://github.com/Ramsaheb/ai-powered-classroom-monitoring-system-)
-**Tech Stack:** `PyTorch`, `YOLOv8`, `FaceNet`, `FastAPI`, `React`
-*   Led the development of a Computer Vision-based attendance system achieving **85%+ face recognition confidence** in live scenarios.
-*   Replaced manual tracking with an end-to-end system backed by FastAPI and SQLite.
+- Engineered hybrid bulk-scraping pipelines for 1.2M+ USPTO patents, reducing ingestion time by 50% while maintaining 100% data completeness.
+- Built Selenium and JavaScript automation across 10K+ Salesforce applications and 100K+ reviews using recursive DOM traversal.
+- Prototyped agentic GenAI applications using LangChain, LangGraph, and FastAPI, exploring modular LLM architectures and workflows.
 
-### 📰 [Advanced Fake News Detector](https://github.com/Ramsaheb/ai-powered-fake-news-detector)
-**Tech Stack:** `PyTorch`, `Hugging Face BERT`, `ResNet50`, `Docker`, `GCP`
-*   Engineered a multimodal Deep Learning classifier combining text (BERT) and image features (ResNet50) across 6 confidence classes.
-*   Deployed as a live Chrome extension backed by FastAPI on GCP + Docker.
+### AI Developer Intern | Arkham Archives
+*Jun 2025 – Sep 2025 | Remote*
 
-### ⚖️ [Legal LLM (Domain-Specific QA)](https://github.com/Ramsaheb/legal-llm)
-**Tech Stack:** `PyTorch`, `Phi-3-mini`, `QLoRA`, `Transformers`
-*   Fine-tuned Phi-3-mini (3.8B) using QLoRA on 5,000+ legal records with 4-bit quantization (6 hours training, loss: 0.0329).
-*   Optimized inference for domain-specific QA deployment on limited compute environments.
-
-### 🛡️ [Veritas-T5 (Anti-Generative AI Engine)](https://github.com/Ramsaheb/veritas-t5-anti-generative-ai)
-**Tech Stack:** `T5 Architecture`, `Python`
-*   Fine-tuned a T5 model to neutralize biased text, corporate jargon, and AI-generated hallucinations.
-*   Achieved a 40% token reduction in output while preserving the core informational intent.
-
-### 📊 [Text-to-SQL LLM Application](https://github.com/Ramsaheb/text-to-sql-llm-application)
-**Tech Stack:** `LLaMA`, `FastAPI`, `RAG`
-*   Developed a Natural Language-to-SQL system utilizing RAG for context retrieval to query databases seamlessly.
+- Built a FastAPI backend integrated with Supabase and LLMs for automated evaluation, reducing manual grading effort by 60%.
+- Developed AI-powered interview preparation, coding practice, and adaptive learning modules with personalized question generation and evaluation.
+- Implemented a RAG-based learning assistant and REST APIs to integrate AI functionalities into an existing social media platform.
 
 ---
 
-## 🏆 Hackathons & Achievements
+## 🚀 Featured Projects
 
-*   🥇 **NEC Challenge 2025 (IIT Bombay):** Top 9 / 4000+ teams in Asia's largest entrepreneurship challenge.
-*   🥈 **OpenEnv AI Hackathon 2026:** Finalist (Top 800 / 31K+ teams) backed by Meta, Hugging Face, PyTorch, and Scaler.
-*   🥉 **PW RIFT AI Hackathon 2026:** Semifinalist for an AI-powered drug-gene risk platform.
-*   🏅 **Certifications:** NPTEL ML & DL Fundamentals, AWS ML & AI Fundamentals, Deloitte Data Analytics, TATA Generative AI.
+### 📰 [Multimodal Fake News Detection System](https://github.com/Ramsaheb/ai-powered-fake-news-detector)
+
+**Tech Stack:** `PyTorch` `BERT` `ResNet50` `FastAPI` `Docker` `GCP`
+
+- Built a 6-class multimodal fake news detection system combining textual and visual features using BERT and ResNet50.
+- Trained the model using 30K+ images with confidence scoring.
+- Deployed the model using FastAPI, Docker, and GCP, with a Chrome extension for browser-based detection.
+
+### ⚖️ [Domain-Specific Legal QA LLM](https://github.com/Ramsaheb/legal-llm)
+
+**Tech Stack:** `PyTorch` `Phi-3-mini` `Unsloth` `QLoRA` `vLLM` `Hugging Face`
+
+- Fine-tuned Phi-3-mini (3.8B) using QLoRA and Unsloth on 5,000+ legal documents.
+- Achieved a training loss of 0.0329 using 4-bit quantization on an NVIDIA T4 GPU.
+- Explored memory-efficient inference using vLLM and 4-bit quantization for low-resource environments.
 
 ---
 
-## 🛠️ Technical Stack
+## 📚 Publication
 
-*   **AI/ML & LLMs:** PyTorch, TensorFlow, Scikit-Learn, NLP, Computer Vision, RAG, Agentic AI, QLoRA, YOLOv8, Prompt Engineering, ChromaDB, LangChain, LangGraph.
-*   **Frameworks & Backends:** Python, SQL, FastAPI, Hugging Face, Transformers, Streamlit.
-*   **Cloud, DevOps & Tools:** Docker, GCP, Git, Supabase, MongoDB, MLflow, Weights & Biases, Ollama.
+### Automated Classroom Observation & Engagement Analysis Using Deep Learning
+*IEEE INDISCON | September 2026*
+
+- Developed a deep learning-based classroom monitoring system using YOLOv8, MTCNN, and FaceNet.
+- Implemented face recognition, attendance tracking, and engagement analysis.
+- Achieved 85%+ confidence in the system.
+
+---
+
+## 🏆 Achievements & Recognition
+
+- 🥇 **NEC Challenge 2025 – IIT Bombay:** Top 9 among 4,000+ teams.
+- 🏅 **OpenEnv AI Hackathon 2026:** Finalist, Top 800 among 31K+ teams.
+- 🏅 **PW RIFT AI Hackathon 2026:** Semifinalist – Pharmacogenomic Risk Prediction.
+- 🌐 **Google Student Ambassador:** Conducted a Generative AI workshop for 30+ students.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| **Programming** | Python, SQL |
+| **AI/ML & Deep Learning** | PyTorch, TensorFlow, Scikit-learn |
+| **Generative AI & LLMs** | Hugging Face, Transformers, LangChain, LangGraph, RAG, QLoRA, PEFT, Unsloth, vLLM, FAISS |
+| **Backend Development** | FastAPI |
+| **Cloud & MLOps** | AWS, GCP, Docker, MLflow |
+| **Data Platforms** | Databricks, Snowflake |
+
+---
+
+## 🎓 Education
+
+**B.E. in Computer Engineering**  
+St. John College of Engineering and Management, Palghar  
+*November 2022 – April 2026*  
+CGPA: **7.68/10**
+
+---
+
+## 📜 Certifications
+
+- NPTEL – Machine Learning and Deep Learning: Fundamentals and Applications (IIT Guwahati)
+- AWS – Machine Learning Terminology and Process
+- Deloitte – Data Analytics
+- TATA – Generative AI Data Analytics
+
+---
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ramsaheb&show_icons=true&theme=radium" alt="Ramsaheb's GitHub Stats" />
+</p>
+
+<p align="center">
+  <i>Building practical AI systems, one project at a time.</i>
 </p>
